@@ -21,6 +21,8 @@ In pratica, il ricavato *Gi* di ciascuno degli *Ni* cercatori che in quel giorno
 
 ![formula](https://latex.codecogs.com/png.latex?G_i&space;=&space;5&space;\\times&space;\\frac{12&space;-&space;2&space;T_i&space;/&space;60}{N_i}),
 
-dove *Ti* indica la distanza, espressa in minuti di viaggio, tra il sito e il villaggio.
+dove *Ti* indica la distanza, espressa in minuti di viaggio, tra il sito e il villaggio.  Le distanze dei sei siti minerari sono pari a 30, 140, 200, 240, 280 e 310 minuti di viaggio. 
 
 Il punteggio finale di ciascun cacciatore d'oro è rappresentato dalla somma delle quantità d'oro ricavate nelle singole giornate.
+
+I dettagli di carattere tecnico sono presentati nel testo degli [[Esercizi]].
